@@ -40,9 +40,9 @@
     
     <link rel="stylesheet" href="/css/card-scene.min.8876dbcd12ef0bb66d5d1639370ddea2fb2042acc39229bcc2c815b7f55fba4c.css">
     
-    <link rel="stylesheet" href="/css/card-stage.min.53f4eeb379d0ba242daee45790eefdc44dea760e4a568a5ae1f7522c87c1a9b3.css">
+    <link rel="stylesheet" href="/css/card-stage.min.6f45850ea515e795b3294b7fe34b0918059f28d9ec9dac656a290f1df637bcf5.css">
     
-    <script src="/js/pocket-cards.8c073719161a8945a0632993ae6c366a45ab92a77b233a4806c311a12e1a3135.js" defer></script>
+    <script src="/js/pocket-cards.0c6bb655822a968be810156f62454d354d6ec2b72a6366f90a71116931a580d3.js" defer></script>
     
 </head>
 <body class="card-stage">
@@ -62,6 +62,9 @@
     </a>
 
     <div class="scene-tools" role="group" aria-label="场景设置">
+        <button type="button" data-board-explore aria-label="收起手牌，观赏牌桌" aria-pressed="false" title="收起手牌，观赏牌桌">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z"/><circle class="eye-open" cx="12" cy="12" r="3"/><path class="eye-shut" d="M4 4l16 16"/></svg>
+        </button>
         <button type="button" data-board-mute aria-label="静音" aria-pressed="false">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="sound-on" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="sound-off" d="m16 9 6 6m-6 0 6-6"/></svg>
         </button>
@@ -134,7 +137,7 @@
     <div class="workshop-controls" data-forest-controls hidden role="group" aria-label="工坊机关，也可以直接操作棋盘上的部件">
         <label class="workshop-gate-label" for="workshop-gate">水闸 <output data-workshop-gate-value for="workshop-gate">0%</output><input id="workshop-gate" data-workshop-gate data-workshop-control type="range" min="0" max="100" step="1" value="0" disabled></label>
         <div class="workshop-energy"><span data-workshop-charge-label>机关蓄能 0%</span><progress data-workshop-charge value="0" max="1" aria-label="水车机关蓄能"></progress></div>
-        <div class="workshop-actions"><button type="button" data-workshop-door data-workshop-control aria-pressed="false" disabled>暗门锁着</button><button type="button" data-workshop-bell data-workshop-control disabled>敲敲铜铃</button><button type="button" data-workshop-lamp data-workshop-control aria-pressed="false" disabled>点亮窗灯</button><button type="button" data-workshop-reset data-workshop-control disabled>机关归位</button></div>
+        <div class="workshop-actions"><button type="button" data-workshop-door data-workshop-control aria-pressed="false" disabled>暗门锁着</button><button type="button" data-workshop-bell data-workshop-control disabled>敲敲铜铃</button><button type="button" data-workshop-lamp data-workshop-control aria-pressed="true" disabled>熄灭提灯</button><button type="button" data-workshop-reset data-workshop-control disabled>机关归位</button></div>
     </div>
     <div class="workshop-controls tide-controls" data-tide-controls role="group" aria-label="观星港机关，也可以直接拖动镜片和透镜">
         <label class="workshop-gate-label" for="tide-mirror">铜镜方向 <output data-tide-angle for="tide-mirror">4°</output><input id="tide-mirror" data-tide-mirror type="range" min="-32" max="32" step="1" value="4" disabled></label>
