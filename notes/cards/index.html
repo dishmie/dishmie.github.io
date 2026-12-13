@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta name="description" content="八张手牌，一点运气，一点取舍。选牌凑牌型、换牌攒分，来一场轻巧的三关卡牌挑战。">
+    <meta name="author" content="Jack">
+    <link rel="canonical" href="https://dishmie.github.io/notes/cards/">
+    <meta property="og:title" content="口袋牌局 · yang">
+    <meta property="og:description" content="八张手牌，一点运气，一点取舍。选牌凑牌型、换牌攒分，来一场轻巧的三关卡牌挑战。">
+    <meta property="og:url" content="https://dishmie.github.io/notes/cards/">
+    <meta property="og:site_name" content="yang">
+    <meta property="og:locale" content="zh_CN">
+    
+    <meta property="og:type" content="website">
+    
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="口袋牌局 · yang">
+    <meta name="twitter:description" content="八张手牌，一点运气，一点取舍。选牌凑牌型、换牌攒分，来一场轻巧的三关卡牌挑战。">
+    
+        
+    <link rel="alternate" type="application/rss+xml" title="yang · 文章订阅" href="https://dishmie.github.io/posts/index.xml">
+        
+    
+    
+    <meta name="msvalidate.01" content="B46311949B856F2A7015F366FB3CE878">
+    <title>口袋牌局 · yang</title>
+    <link rel="icon" type="image/png" href="/favicon.ico">
+    
+    <link rel="stylesheet" href="https://dishmie.github.io/style.min.d252ad53a5e6b2ae6b8c6c1661107189be3668e36c8dd61697bbe008595a7e04.css">
+    
+    
+    
+    <link rel="stylesheet" href="/css/lab.min.b70dc85f7ce1d72cccf6323e52d96e6dd79dc8c6b9a3153d8db12015eb6908ff.css">
+    
+    
+    
+    
+    
+    <link rel="stylesheet" href="/css/pocket-cards.min.8bcf92389fecd78584f48cc8d10411829e4907401969ccd931e03641d6ed8a40.css">
+    
+    <link rel="stylesheet" href="/css/card-scene.min.8876dbcd12ef0bb66d5d1639370ddea2fb2042acc39229bcc2c815b7f55fba4c.css">
+    
+    <link rel="stylesheet" href="/css/card-stage.min.53f4eeb379d0ba242daee45790eefdc44dea760e4a568a5ae1f7522c87c1a9b3.css">
+    
+    <script src="/js/pocket-cards.1502728c621922daddd816f862a3ac2f6a4f6191d3b9d6e70eec17391d1d4115.js" defer></script>
+    
+</head>
+<body class="card-stage">
+
+
+<main class="card-game" data-card-game data-skin="forest" data-board-theme="tide" aria-label="口袋牌局">
+    
+    <div class="card-intro">
+        <div><span class="card-eyebrow">口袋牌局 / 棋盘 02</span><h2 data-board-title>潮汐观星港</h2><p>轻触桌边的小机关，让世界慢慢醒来。</p></div>
+        <div class="workshop-seal" aria-hidden="true"><span>♣</span><small>MOSSWHEEL<br>WORKSHOP</small></div>
+    </div>
+
+    <a class="card-exit" href="/notes/" aria-label="返回实验室">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 5 3 12l7 7m-7-7h18"/></svg>
+    </a>
+
+    <div class="scene-tools" role="group" aria-label="场景设置">
+        <button type="button" data-board-mute aria-label="静音" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="sound-on" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="sound-off" d="m16 9 6 6m-6 0 6-6"/></svg>
+        </button>
+        <button type="button" data-board-reset aria-label="重置当前场景所有机关">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg>
+        </button>
+    </div>
+
+    <div class="card-board-picker" role="group" aria-label="选择棋盘，不影响当前牌局">
+        <button type="button" data-board-choice="forest" aria-pressed="false" disabled>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 17C.5 5 13 7 21 3c0 11-4 20-14 16M3 22 16 9m-6 6v-4m0 4h5"/></svg>林间水车工坊
+        </button>
+        <button type="button" data-board-choice="tide" aria-pressed="true" disabled>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11 3a9 9 0 1 0 10 11A8.5 8.5 0 0 1 11 3Z"/><path fill="currentColor" stroke="none" d="m18 1 1.4 4.6L24 7l-4.6 1.4L18 13l-1.4-4.6L12 7l4.6-1.4Z"/></svg>潮汐观星港
+        </button>
+    </div>
+    <aside class="card-scoreboard" aria-label="牌局进度">
+        <div class="round-badge">第 <b data-card-round>1</b> 关
+            <ol class="card-stages" aria-label="三个关卡"><li data-card-stage="1" aria-current="step">01</li><li data-card-stage="2">02</li><li data-card-stage="3">03</li></ol>
+        </div>
+        <div class="round-score">
+            <span>得分</span> <strong data-card-score>0</strong> / <b data-card-target>120</b>
+            <progress data-card-progress max="120" value="0" aria-label="本关得分进度"></progress>
+        </div>
+        <div class="round-counter"><span>出牌</span><strong data-card-plays>4</strong></div>
+        <div class="round-counter"><span>换牌</span><strong data-card-discards>3</strong></div>
+    </aside>
+    <div class="card-scene" data-card-scene data-board="/imgs/card-scenes/tide_hudb26578619dda230aada4fc3dcad1ef2_2744669_1584x990_resize_q94_h2_box_3.webp" data-forest-board="/imgs/card-scenes/forest_hufb4daed8ed0d647af097924f6c6fac6a_3012918_1584x990_resize_q94_h2_box_3.webp" data-tide-board="/imgs/card-scenes/tide_hudb26578619dda230aada4fc3dcad1ef2_2744669_1584x990_resize_q94_h2_box_3.webp">
+        <div class="workshop-world">
+            <img class="workshop-backdrop" alt="月光下的潮池、灯塔与栈桥。" width="1584" height="990">
+            <div class="workshop-canvas" data-board-mount><div class="workshop-canvas" data-workshop-canvas></div></div>
+            <span class="workshop-inscription" aria-hidden="true">林间水车工坊<small>THE MOSSWHEEL WORKSHOP</small></span>
+        </div>
+        <div class="scene-pan" role="group" aria-label="浏览景观">
+            <button type="button" data-pan="left" aria-label="向左看">‹</button>
+            <button type="button" data-pan="overview" aria-pressed="false">全景</button>
+            <button type="button" data-pan="right" aria-label="向右看">›</button>
+        </div>
+        <div class="card-workbench">
+        <section class="card-table" aria-label="牌桌">
+            <div class="card-played"><span class="card-section-label">上一手</span><div class="card-last" data-card-last><span class="card-table-empty" aria-hidden="true">♠ ♥ ♣ ♦</span></div><p data-card-last-label>牌桌正在准备…</p></div>
+            <div class="card-result" data-card-result hidden><div><h3 data-card-result-title></h3><p data-card-result-text></p></div><button type="button" data-card-action="continue" disabled>进入下一关 →</button></div>
+            <div class="card-hand" data-card-hand role="group" aria-label="手牌，点击选择或取消，也可以向上拖出"></div>
+            <div class="card-preview">
+                <strong data-card-preview-name>选 1–5 张牌</strong>
+                <span data-card-preview-math>向上拖动也能出牌</span>
+                <small>已选 <b data-card-selected>0</b> / 5</small>
+            </div>
+            <div class="card-actions">
+                <button type="button" class="card-clear-button" data-card-action="clear" aria-label="取消选择" title="取消选择 (Esc)" disabled>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></svg>
+                </button>
+                <button type="button" class="card-discard-button" data-card-action="discard" disabled>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-4l2 2m0-5v5h-5M21 14a9 9 0 0 1-15 4l-2-2m0 5v-5h5"/></svg>换牌
+                </button>
+                <button type="button" class="card-play-button" data-card-action="play" disabled>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 7 2 8.3l3.5 13 4.5-1.2"/><rect x="9" y="2.5" width="12" height="17" rx="2"/><path fill="currentColor" stroke="none" d="m15 6 3 5-3 5-3-5Z"/></svg>出牌
+                </button>
+            </div>
+            <p class="card-notice" data-card-notice role="status" aria-live="polite">卡牌正在加载…</p>
+        </section>
+        </div>
+    </div>
+    <details class="scene-keyboard-controls" data-card-guide>
+    <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 4 2 7 7 2-7 2-2 7-2-7-7-2 7-2Z M18 1v6m-3-3h6"/></svg>桌边机关</summary>
+    <div class="scene-panel-content">
+    <div class="workshop-journal">
+        <div class="workshop-story"><span class="workshop-story-mark" aria-hidden="true">✦</span><div><p data-workshop-status role="status" aria-live="polite">拖动左上方的铜把手，放一点水进来。</p><small data-workshop-discovery>木梁里，藏着一段小秘密</small></div></div>
+    </div>
+    <div class="workshop-controls" data-forest-controls hidden role="group" aria-label="工坊机关，也可以直接操作棋盘上的部件">
+        <label class="workshop-gate-label" for="workshop-gate">水闸 <output data-workshop-gate-value for="workshop-gate">0%</output><input id="workshop-gate" data-workshop-gate data-workshop-control type="range" min="0" max="100" step="1" value="0" disabled></label>
+        <div class="workshop-energy"><span data-workshop-charge-label>机关蓄能 0%</span><progress data-workshop-charge value="0" max="1" aria-label="水车机关蓄能"></progress></div>
+        <div class="workshop-actions"><button type="button" data-workshop-door data-workshop-control aria-pressed="false" disabled>暗门锁着</button><button type="button" data-workshop-bell data-workshop-control disabled>敲敲铜铃</button><button type="button" data-workshop-lamp data-workshop-control aria-pressed="false" disabled>点亮窗灯</button><button type="button" data-workshop-reset data-workshop-control disabled>机关归位</button></div>
+    </div>
+    <div class="workshop-controls tide-controls" data-tide-controls role="group" aria-label="观星港机关，也可以直接拖动镜片和透镜">
+        <label class="workshop-gate-label" for="tide-mirror">铜镜方向 <output data-tide-angle for="tide-mirror">4°</output><input id="tide-mirror" data-tide-mirror type="range" min="-32" max="32" step="1" value="4" disabled></label>
+        <label class="workshop-gate-label" for="tide-focus">透镜焦距 <output data-tide-distance for="tide-focus">20%</output><input id="tide-focus" data-tide-focus type="range" min="0" max="100" step="1" value="20" disabled></label>
+        <div class="workshop-actions"><button type="button" data-tide-shutter aria-pressed="false" disabled>打开光栅门</button><button type="button" data-tide-reset disabled>机关归位</button></div>
+    </div>
+    </div></details>
+    <details class="card-menu" data-card-menu><summary aria-label="规则与存档"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>规则与存档</span></summary><div class="scene-panel-content">
+    <div class="round-stats"><span>牌堆 <b data-card-deck>44</b> 张</span><span>本局累计 <b data-card-total>0</b></span><span>本机最高 <b data-card-best>0</b></span></div>
+    <div class="card-hand-heading"><span>手牌排序</span><div class="card-sort" role="group" aria-label="手牌排序"><button type="button" data-card-action="sort-rank" aria-pressed="true" disabled>按点数</button><button type="button" data-card-action="sort-suit" aria-pressed="false" disabled>按花色</button></div></div>
+    <p>点击选牌，向上拖动一张牌就能和已选的牌一起打出。点击眼睛收起手牌，打开「桌边机关」查看线索。</p>
+    <div class="card-under"><p data-card-save>牌局自动保存在这个浏览器里。</p><button type="button" data-card-action="restart" disabled>↻ 重新开局</button></div>
+    <div class="card-confirm" data-card-confirm hidden><span>放下这局，重新洗一副牌？最高分会保留。</span><div><button type="button" data-card-action="restart-no" disabled>继续这局</button><button type="button" data-card-action="restart-yes" disabled>重新开始</button></div></div>
+    <details class="card-help"><summary>第一次玩？展开看看牌型和规则</summary><div class="card-help-content"><div><h3>把牌凑在一起，就有分数。</h3><p>点击手牌，选择 1–5 张，再点「出牌」。相同点数凑对子、两对、三条或四条；连续五个点数是顺子；五张同花色是同花；三条加一对是葫芦；同花又连续，就是同花顺。凑不成组合时算高牌。</p><p>每关有 4 次出牌和 3 次换牌机会。「换牌」会弃掉选中的牌，再从牌堆补牌，不消耗出牌次数。达到目标立即过关，下一关重新洗牌并补满次数。</p><p><b>得分 =（基础筹码 + 计分牌点数）× 倍率。</b>J、Q、K 算 10 点，A 算 11 点。顺子支持 A2345 和 10JQKA，不能首尾相连。</p><p>只有组成牌型的牌计点：高牌只算最高一张，对子、三条等只算成组的牌。选中的其他牌也会被打出。上次出牌中，淡色牌不参与计分。</p><p>键盘：Tab 聚焦手牌，方向键移动，空格或 Enter 选牌，Esc 取消选择。手机直接轻点牌面。清除浏览器数据会清除本机牌局与最高分。</p></div><table><caption>牌型速查</caption><thead><tr><th scope="col">牌型</th><th scope="col">基础筹码 × 倍率</th></tr></thead><tbody data-card-rules></tbody></table></div></details>
+    </div></details>
+    <noscript><p class="card-fallback">开启 JavaScript 后，即可选牌、换牌和挑战三道关卡。</p></noscript>
+</main>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CRSZGNQND1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', "G-CRSZGNQND1", {
+            allow_google_signals: false,
+            allow_ad_personalization_signals: false
+        });
+    </script>
+    
+    <script defer src="/js/analytics-events.min.3b79924fe8ed153bc027578712fad6dea443092e82033cf49c8171c5e27dd61d.js" data-ga-id="G-CRSZGNQND1" data-track-article="false"></script></body>
+</html>

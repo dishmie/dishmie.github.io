@@ -331,5 +331,32 @@
       <description>Reactor Reactor先是通过IO多路复用(select\poll\epoll)，非阻塞地监听到是否有请求连接过来了， 再分发到资源处理器负责处理具体的（连接、读、写）</description>
     </item>
     
+    <item>
+      <title>像素沙盒</title>
+      <link>https://dishmie.github.io/notes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://dishmie.github.io/notes/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>像素音乐盒</title>
+      <link>https://dishmie.github.io/notes/music/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://dishmie.github.io/notes/music/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>口袋牌局</title>
+      <link>https://dishmie.github.io/notes/cards/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://dishmie.github.io/notes/cards/</guid>
+      <description></description>
+    </item>
+    
   </channel>
 </rss>
